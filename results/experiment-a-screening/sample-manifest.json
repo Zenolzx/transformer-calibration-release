@@ -1,0 +1,40 @@
+{
+  "source_sha256": "6418d412de72888f52b5142c761ac21a582f7d1166f0bfbdb5f03ccfdec90443",
+  "source_bytes": 2227753162,
+  "excluded_train_prefix_bytes": 16778238,
+  "untagged_tail_bytes": 558,
+  "complete_nonempty_suffix_documents": 2697099,
+  "documents_by_layer": {
+    "flagged": 120000,
+    "clear": 120000
+  },
+  "candidates_checked": 355014,
+  "candidate_pool": 600000,
+  "exclusions": {
+    "previous_exact_document": 6660,
+    "too_short": 15286,
+    "flagged_after_quota": 93068
+  },
+  "window_checks": 40,
+  "inputs_sha256": {
+    "configs/experiment-a-screening.json": "730518e68bdbf47aec7251d2f5ded2d3eebe1e297e5e58776893495ca52f1cab",
+    "configs/group5-replication.json": "b252746e805d23400d12a0a18d18498e3da0c5a61c9169ef1ea98fda7f489c88",
+    "configs/calibration-frozen.json": "a7973af2f7553b633c49af2c971bbd3dec7dd668004c631178cf2eb4989be429",
+    "scripts/19_group5_replication.py": "60d2c47eb48ea80ae3270e2d0f982234586a371edf1dbd7e953ba9bfc28b7e34",
+    "scripts/14_compare_checkpoints.py": "2c03d5cab9f2656bcb84c31bd354ba86458aee360a53249a0116dd9e2b3b3b61",
+    "scripts/07_run_pilot.py": "e970f966a73d34ec2d30986441fd4c9b0cd68060586ba8331478172bf3f67bef",
+    "scripts/22_experiment_a_screening.py": "70dcf526f80fcfb3c8765f359205d8dba054ef0f9ab68a75e830c37942f5f88d",
+    "results/experiment-a-screening/sample.csv": "b5983749c162ec0491024a54128d497449fe0376fa6459d284e6b57f636a6aaa",
+    "results/experiment-a-screening/windows.npz": "43fed28a26f16534356c42b633f7f4dbe0319946977f96cfb9785c0478b4b1c5",
+    "results/group5-replication/sample.csv": "fe53d4d384076a4d12b741dbcc352a3abd22c07987af4250e7a98cb3505fb707",
+    "results/group5-replication/sample-manifest.json": "57bdeea968f1d7d3959181d699c51394d96e0e21d3c130bd0e3a26372ffc8c60",
+    "snapshot/raw/train-m4-subset.txt": "2409db369c37d692122338fe5fc3bc1baf7baa1b28871f1258b3b0c188b09792",
+    "snapshot/raw/TinyStoriesV2-GPT4-valid.txt": "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d",
+    "results/supplement/corpora/tinystories-v1.txt": "94e431816c4cce81ff71e4408ff8d3bda9a42e8d2663986697c3954288cb38b4",
+    "results/supplement/corpora/tinystories_v1_overlap_screened-predictions.csv": "d7335e2f7ca9033cd97d86f5fa4e81021d9b9501aeaa19a5de9f84cfaf92172a",
+    "results/supplement/corpora/external-stories.json": "9554d5c5f3c7b1b76c5b638cb82866b110336e3ae4ddb406d1d712ef431a708d",
+    "results/supplement/corpora/gutenberg_external-predictions.csv": "ad1c3f4204384b1c30e901a53bdade450cb0ac084de149e233958488c084500d"
+  },
+  "checkpoint_sha256": "65308c9acca4a0099ff16d43249e4aca0bdab13762a1fd9798ddd0c48405bba0",
+  "created_at": "2026-12-10T12:17:17.646396+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "documents_per_layer": 120000,
+  "candidate_budget": 600000,
+  "candidate_seed": 2026121011,
+  "position_seed": 2026121012,
+  "bootstrap_seed": 2026121013,
+  "bootstrap_repeats": 10000,
+  "family_alpha": 0.05,
+  "bias_tolerance": 0.02,
+  "difference_tolerance": 0.015,
+  "batch_size": 8
+}
