@@ -1,0 +1,27 @@
+{
+  "status": "formal_predictions_complete_statistics_pending",
+  "completed_at": "2026-12-10T08:23:43.432239+08:00",
+  "documents": 8000,
+  "checkpoint_step": 500,
+  "run_identity_sha256": "f06889ad480735cf17ac09276a5018bd4cabfaa649f832d224581b42b58437f2",
+  "predictions_sha256": "4a58d693cb6d6d9b6edb7d757b3cc5bc99dc445575fdecea5c4488034177e86a",
+  "frozen_config_sha256": "a7973af2f7553b633c49af2c971bbd3dec7dd668004c631178cf2eb4989be429",
+  "group_counts": {
+    "1": 1667,
+    "2": 1784,
+    "3": 1487,
+    "4": 1394,
+    "5": 1668
+  },
+  "pilot_formal_overlap": 0,
+  "inference_seconds_sum": 6.123650166973675,
+  "inference_documents_per_second": 1306.4103568727573,
+  "peak_cuda_allocated_MiB": 74.5166015625,
+  "probability_sum_max_error": 4.76837158203125e-07,
+  "invocation_total_wall_seconds": 9.982639834997826,
+  "invocation_prediction_loop_wall_seconds": 8.47345388100075,
+  "invocation_new_documents": 8000,
+  "timing_note": "Batch timing excludes CSV writes/loading and includes input construction/H2D/checks; persisted batches summed across resume. Current invocation wall time is not cumulative across restarts.",
+  "formal_configuration_unchanged": true,
+  "group_intervals_and_tests_computed": false
+}

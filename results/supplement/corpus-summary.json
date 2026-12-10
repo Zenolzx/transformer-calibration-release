@@ -1,0 +1,44 @@
+[
+  {
+    "analysis": "tinystories_v1_overlap_screened",
+    "n": 1200,
+    "accuracy": 0.345,
+    "mean_confidence": 0.34472647986219573,
+    "ece": 0.02849116304113219,
+    "bias_estimate": 0.0002735201378042499,
+    "bias_lo": -0.023552862373969603,
+    "bias_hi": 0.024099902649578103,
+    "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-valid.txt",
+    "source_sha256": "94e431816c4cce81ff71e4408ff8d3bda9a42e8d2663986697c3954288cb38b4",
+    "screen_counts": {
+      "short_screened": 6,
+      "exact_match": 23,
+      "shared_12_word_passage": 949,
+      "short_after_tokenization": 52
+    },
+    "provenance_limit": "Overlap-screened against actual training and current validation files."
+  },
+  {
+    "analysis": "gutenberg_external",
+    "n": 300,
+    "accuracy": 0.11333333333333333,
+    "mean_confidence": 0.24764926760767897,
+    "ece": 0.13431593427434563,
+    "bias_estimate": -0.13431593427434563,
+    "bias_lo": -0.17316357782697483,
+    "bias_hi": -0.09546829072171642,
+    "book_clusters": 87,
+    "largest_book_cluster": 22,
+    "book_cluster_bias_interval": [
+      -0.16899275764385455,
+      -0.09977020337069846
+    ],
+    "source": "Travis-ML/ShortStory-SFT-jsonl",
+    "source_sha256": "9554d5c5f3c7b1b76c5b638cb82866b110336e3ae4ddb406d1d712ef431a708d",
+    "screen_counts": {
+      "exact_match": 9,
+      "shared_12_word_passage": 1
+    },
+    "provenance_limit": "Overlap-screened against actual training and current validation files."
+  }
+]

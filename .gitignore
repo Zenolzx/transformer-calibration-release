@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+snapshot/
+*.pt
+*.pth
+*.safetensors
+*.npz
+regenerated-figures/

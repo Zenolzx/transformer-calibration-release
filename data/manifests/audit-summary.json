@@ -1,0 +1,43 @@
+{
+  "status": "exact_match_audit_passed",
+  "checked_at": "2026-12-10T08:11:16.552836+08:00",
+  "script_sha256": "d29916646fb00239ce19de7ff0fe285101d84810355c4c5e966aecb657dc04f8",
+  "manifest_sha256": "f653ad06dc186586c533bd2a46ff2f192be87f3518d4403d323b3831406e8ef5",
+  "valid_array_sha256": "497f182e39b47f8f6e1d719af147a8fb8ca23c84d431e65316cae9ad7e0dd208",
+  "train_array_sha256": "9d1680d762de1da15ffcf8da6180edcc9f75200c92854d15fb41ceeef81f4e8e",
+  "tokenizer_sha256": "e763559326939b86608eb57d9ff0f2977524d02b7709011941dbcb0287eccc78",
+  "engineering_reservation_sha256": "e79eadca0ec94e7cdf6ac976a0d32ce90c36b4a8b144940d6e49422ed09df840",
+  "eligible_manifest_sha256": "f0662bd66a5cd3aebc89672c107e6b7d5b25b06ad4c71e77e7a584ce3357b2c2",
+  "normalization": "normalize CRLF/CR to LF; strip leading/trailing whitespace; preserve case/punctuation",
+  "context_length": 128,
+  "valid_fragment_count": 27631,
+  "valid_nonempty_fragment_count": 27630,
+  "train_nonempty_fragments": 20395,
+  "train_unique_normalized_fragments": 20395,
+  "train_eos_count": 20395,
+  "sequential_counts": {
+    "boundary_fragment": 2,
+    "reserved_engineering_example": 4,
+    "eligible": 26409,
+    "shorter_than_129_tokens": 1215,
+    "empty": 1
+  },
+  "complete_valid_fragments_with_exact_train_overlap": 0,
+  "eligible_documents": 26409,
+  "can_support_500_pilot_plus_8000_formal": true,
+  "eligible_token_length_quantiles": {
+    "0": 129.0,
+    "0.25": 160.0,
+    "0.5": 183.0,
+    "0.75": 218.0,
+    "1": 1175.0
+  },
+  "full_decode_matches_raw_train_and_valid": true,
+  "reencoding_checks_passed": 20,
+  "limitations": [
+    "Exact normalized whole-document overlap checked only against actual training subset.",
+    "Near duplicates, shared templates, partial overlap and source dependence are not ruled out.",
+    "Whether validation data influenced historical model selection remains to be documented.",
+    "Length filter and conservative boundary exclusions restrict the target story population."
+  ]
+}

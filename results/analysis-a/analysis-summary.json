@@ -1,0 +1,73 @@
+{
+  "status": "experiment_A_complete",
+  "analyzed_at": "2026-12-10T08:28:27.616813+08:00",
+  "documents": 8000,
+  "group_count": 5,
+  "overall_supplementary": {
+    "n": 8000,
+    "correct_count": 3299,
+    "incorrect_count": 4701,
+    "mean_confidence": 0.39619009860500226,
+    "accuracy": 0.412375,
+    "mean_deviation": 0.016184901394997724,
+    "deviation_sample_sd": 0.41614525667720126,
+    "standard_error": 0.004652645412221601,
+    "interval_method": "CLT_normal_approximation",
+    "pointwise_ci_lower": 0.007065883954207873,
+    "pointwise_ci_upper": 0.025303918835787573,
+    "simultaneous_ci_lower": 0.007065883954207873,
+    "simultaneous_ci_upper": 0.025303918835787573,
+    "z_statistic": 3.4786449344459203,
+    "p_raw": 0.0005039558359953496,
+    "p_bonferroni": 0.0005039558359953496,
+    "reject_zero_familywise": true,
+    "direction": "underconfidence_evidence",
+    "simultaneous_interval_within_tolerance": true,
+    "variance_Y": 0.24235215339417424,
+    "variance_C": 0.0677261910998923,
+    "covariance_Y_C": 0.06845073491956644
+  },
+  "fixed_bin_ECE_descriptive": 0.016184901394997724,
+  "group_rejections_familywise": [
+    5
+  ],
+  "group_directions": {
+    "1": "direction_unresolved",
+    "2": "direction_unresolved",
+    "3": "direction_unresolved",
+    "4": "direction_unresolved",
+    "5": "underconfidence_evidence"
+  },
+  "group_intervals_within_5pp_tolerance": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "all_groups_use_CLT": true,
+  "primary_family_alpha": 0.05,
+  "interval_units": "probability units; multiply by 100 for percentage points",
+  "independence_assumption": "One observation per eligible story; residual story/source dependence not ruled out.",
+  "history_review_conclusion": "Available recorded evidence supports validation-loss monitoring during a preplanned fixed 500-step run; no validation-driven checkpoint selection or hyperparameter tuning was found for the selected run. Unrecorded activity cannot be ruled out.",
+  "interpretation_limits": [
+    "Intervals are approximate under independent-document sampling; they are not exact nonnormal finite-sample guarantees.",
+    "Failure to reject zero is not proof of calibration; group means can conceal within-group differences.",
+    "Overall signed bias can cancel; ECE is descriptive and depends on bins and sample size.",
+    "Overall interval is supplementary, outside the five-group primary test family.",
+    "Results describe the fixed model on eligible existing validation stories with 128-token context."
+  ],
+  "hashes": {
+    "frozen_config": "a7973af2f7553b633c49af2c971bbd3dec7dd668004c631178cf2eb4989be429",
+    "predictions": "4a58d693cb6d6d9b6edb7d757b3cc5bc99dc445575fdecea5c4488034177e86a",
+    "formal_manifest": "4d05204a36a92b20dde2b30eda2a9678d251705acaf4f4f9cc17d4f324466f81",
+    "inference_summary": "be6a918f9c654935cf2cc578033e606fc582afd719d4c40bd7a20bea333105b8",
+    "group_statistics": "bef02c3cc70ec98b7428c49015f4098f0231a077f2243922429944068588dd12",
+    "analysis_script": "3b3bde75d64b2063e3451f7b89d79f117a77dc1d04f697a7359b356daee89ca8",
+    "history_review": "650d73297b429c6613e64c4d124cb39819989f7aa4de8597b31c65b8aca2edf9"
+  },
+  "versions": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "numpy": "2.4.4",
+    "scipy": "1.18.1"
+  }
+}

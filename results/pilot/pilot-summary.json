@@ -1,0 +1,29 @@
+{
+  "status": "pilot_complete_not_formal_evidence",
+  "completed_at": "2026-12-10T08:18:59.360521+08:00",
+  "checkpoint_step": 500,
+  "run_identity_sha256": "b75f4eff8ecba1fa874039aeaef80141df8b3239e1449fd53a397ff32be2b987",
+  "predictions_sha256": "a8d1e50f779469ffd09eb356a88efe5188b0534063d69e9e3169e1cd0a61d3a3",
+  "documents": 500,
+  "accuracy": 0.444,
+  "mean_confidence": 0.40184605664014816,
+  "mean_deviation_Y_minus_C": 0.042153943359851835,
+  "deviation_sample_sd": 0.43144835855237945,
+  "confidence_quantiles": {
+    "0": 0.021113283932209015,
+    "0.2": 0.16249549090862275,
+    "0.4": 0.28946356773376464,
+    "0.6": 0.42092211246490474,
+    "0.8": 0.6350534081459046,
+    "1": 0.9988716244697571
+  },
+  "inference_seconds_sum": 2.0510270860177116,
+  "inference_documents_per_second": 243.78030081055803,
+  "peak_cuda_allocated_MiB": 74.5166015625,
+  "probability_sum_max_error": 4.76837158203125e-07,
+  "invocation_total_wall_seconds": 4.844617925999046,
+  "invocation_pilot_loop_wall_seconds": 2.600270273997012,
+  "timing_note": "Batch timings include context construction, H2D, forward and checks, exclude CSV writes/model loading. First batch includes extra checks. Resume sums persisted batch timings.",
+  "formal_inference_started": false,
+  "formal_configuration_frozen": false
+}

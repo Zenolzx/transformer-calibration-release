@@ -1,0 +1,27 @@
+{
+  "stage": "formal_fixed_design",
+  "frozen_config_sha256": "a7973af2f7553b633c49af2c971bbd3dec7dd668004c631178cf2eb4989be429",
+  "formal_manifest_sha256": "4d05204a36a92b20dde2b30eda2a9678d251705acaf4f4f9cc17d4f324466f81",
+  "checkpoint_sha256": "65308c9acca4a0099ff16d43249e4aca0bdab13762a1fd9798ddd0c48405bba0",
+  "valid_array_sha256": "497f182e39b47f8f6e1d719af147a8fb8ca23c84d431e65316cae9ad7e0dd208",
+  "snapshot_python_code_sha256": "f6d2b15df05421d62d1511ad9c84226381774afa1ee9157b1024b85f7369882c",
+  "script_sha256": "b5dd5c4957c3d0d2d8d14ef6075ac998cf6939ab4dc4f7216689960a6c3d6bb9",
+  "support_script_sha256": "e970f966a73d34ec2d30986441fd4c9b0cd68060586ba8331478172bf3f67bef",
+  "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.4.4",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "batch_size": 8,
+  "context_length": 128,
+  "formal_n": 8000,
+  "bin_edges": [
+    0.0,
+    0.16249549090862275,
+    0.28946356773376464,
+    0.42092211246490474,
+    0.6350534081459046,
+    1.0
+  ],
+  "precision": "fp32; no autocast; TF32 disabled",
+  "checkpoint_save_interval_documents": 100
+}

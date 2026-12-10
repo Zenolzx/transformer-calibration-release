@@ -1,0 +1,11 @@
+{
+  "internal_confirmation": {"documents": 17909, "selection": "all unused formal-pool rows in frozen order"},
+  "contexts": {"lengths": [64,128,256], "paired_max_n": 3000, "short_max_n": 1000, "position_max_n": 1000},
+  "corpus": {"similar_max_n": 1200, "external_max_n": 300, "seed": 8701},
+  "dependence": {"similarity_threshold": 0.5, "prefix_template_words": 8, "bootstrap_repeats": 1000, "seed": 8702},
+  "sensitivity": {"equal_width_bins": [3,5,10], "tail_threshold": 0.9, "bootstrap_repeats": 1500, "seed": 8703},
+  "experiment_b": {"batch_n": 2000, "simulation_n": [30,100,500], "repetitions": 3000, "seed": 8704},
+  "training_seeds": [42,43,44],
+  "training_steps": [100,300,500],
+  "annotation": {"per_group": 12, "raters": 2, "seed": 8705}
+}

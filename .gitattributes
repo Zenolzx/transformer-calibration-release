@@ -1,0 +1,4 @@
+# Frozen inputs are checked by SHA-256. Preserve their exact bytes.
+/configs/*.json -text
+/data/manifests/*.csv -text
+/results/** -text

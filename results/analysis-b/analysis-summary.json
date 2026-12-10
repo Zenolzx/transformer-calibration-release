@@ -1,0 +1,32 @@
+{
+  "status": "experiment_B_complete",
+  "reference_n": 8000,
+  "reference_mean": 0.016184901394997724,
+  "reference_sd_ddof0": 0.4161192467858244,
+  "sampling": {
+    "statistic": "overall mean(Y-C)",
+    "sample_sizes": [
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "repeats_per_n": 500,
+    "rng": "PCG64",
+    "seed": 20261211,
+    "replace": true,
+    "reference": "formal empirical distribution, not true language population",
+    "reference_variance_ddof": 0,
+    "sample_sd_ddof": 1,
+    "finite_population_correction": false
+  },
+  "numpy_version": "2.4.4",
+  "predictions_sha256": "4a58d693cb6d6d9b6edb7d757b3cc5bc99dc445575fdecea5c4488034177e86a",
+  "frozen_config_sha256": "a7973af2f7553b633c49af2c971bbd3dec7dd668004c631178cf2eb4989be429",
+  "summary_rows": 7,
+  "resample_rows": 3500,
+  "csv_units": "probability units, multiply by 100 for percentage points"
+}

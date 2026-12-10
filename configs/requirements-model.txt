@@ -1,0 +1,6 @@
+torch==2.11.0
+numpy==2.4.4
+regex==2026.3.32
+einops==0.8.2
+jaxtyping==0.3.9
+tqdm==4.67.3

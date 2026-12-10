@@ -1,0 +1,4 @@
+rule,rule_label,n_items,accept_rate_model_a,accept_rate_model_b,observed_agreement,chance_agreement,cohens_kappa,discordant_pairs,both_accept_rate,both_top1_rate,consensus_mass_both_accept_mean,consensus_mass_both_accept_min,consensus_mass_both_accept_max,consensus_mass_union_mean,consensus_mass_union_share_ge_0_9
+baseline,标准 A 基准合理性,180,0.833333,0.850000,0.972222,0.733333,0.895833,5,0.827778,0.916667,0.529047,0.000000,0.982424,0.538146,0.100000
+plot,标准 B 情节连贯优先,180,0.766667,0.788889,0.933333,0.654074,0.807281,12,0.744444,0.883333,0.500853,0.000000,0.982424,0.522019,0.100000
+child,标准 C 儿童语言优先,180,0.794444,0.827778,0.955556,0.693025,0.855218,8,0.788889,0.916667,0.521837,0.000000,0.982424,0.530480,0.100000

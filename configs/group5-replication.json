@@ -1,0 +1,18 @@
+{
+  "source": "/home/liuzhexi/Lab/CS336-assignment1/var/tinystories_raw/TinyStoriesV2-GPT4-train.txt",
+  "documents": 50000,
+  "candidate_budget": 200000,
+  "candidate_seed": 2026121005,
+  "position_seed": 2026121006,
+  "bootstrap_seed": 2026121007,
+  "bootstrap_repeats": 2000,
+  "context_length": 128,
+  "minimum_document_tokens": 129,
+  "group5_min_confidence": 0.6350534081459046,
+  "partial_overlap_words": 12,
+  "opening_proxy_words": 8,
+  "batch_size": 8,
+  "primary_interval": "two-sided 95% normal approximation for mean Y-C among group-5 documents; positive lower endpoint is directional replication",
+  "sensitivity": "95% percentile bootstrap resampling 8-word opening proxy clusters; four equal byte-range segments of unused source are descriptive",
+  "selection_rule": "Take first 50000 qualifying stories in seeded hash-priority order over the entire unused suffix. No outcome or confidence used in selection."
+}
